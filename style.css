@@ -1,0 +1,87 @@
+:root {
+    --primary: #b01c2e;
+    --dark: #121212;
+    --grey: #f8f9fa;
+    --white: #ffffff;
+    --border: #dee2e6;
+}
+
+* { margin: 0; padding: 0; box-sizing: border-box; }
+body { font-family: 'Plus Jakarta Sans', sans-serif; color: var(--dark); line-height: 1.6; }
+
+.container { max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+
+/* Navbar */
+.navbar { position: fixed; width: 100%; top: 0; background: var(--white); border-bottom: 3px solid var(--primary); z-index: 1000; padding: 10px 5%; }
+.nav-container { display: flex; justify-content: space-between; align-items: center; }
+.nav-logo { height: 90px; width: auto; }
+.nav-links { display: flex; list-style: none; gap: 20px; }
+.nav-links a { text-decoration: none; color: var(--dark); font-weight: 700; font-size: 0.9rem; }
+.nav-status { font-size: 0.7rem; font-weight: 800; color: #28a745; display: flex; align-items: center; }
+.pulse { width: 8px; height: 8px; background: #28a745; border-radius: 50%; margin-right: 5px; animation: pulse 2s infinite; }
+
+/* Hero */
+.hero { height: 70vh; background: linear-gradient(rgba(0,0,0,0.7), rgba(0,0,0,0.7)), url('https://images.unsplash.com/photo-1586528116311-ad8dd3c8310d?q=80&w=2000'); background-size: cover; background-position: center; display: flex; align-items: center; justify-content: center; text-align: center; color: var(--white); margin-top: 110px; }
+.hero h1 { font-size: 3.5rem; font-weight: 800; margin-bottom: 15px; }
+.hero p { max-width: 700px; margin: 0 auto 30px; font-size: 1.1rem; }
+.badge { background: var(--primary); padding: 5px 12px; border-radius: 4px; font-size: 0.8rem; font-weight: 800; }
+.btn { padding: 12px 25px; border-radius: 4px; text-decoration: none; font-weight: 700; display: inline-block; transition: 0.3s; }
+.btn-primary { background: var(--primary); color: white; }
+.btn-outline { border: 2px solid white; color: white; margin-left: 10px; }
+
+/* Sezioni e Processo */
+.section { padding: 80px 0; }
+.section-header { text-align: center; margin-bottom: 50px; }
+.section-header h2 { font-size: 2.2rem; color: var(--primary); font-weight: 800; }
+.light-bg { background: var(--grey); }
+.process-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 20px; }
+.process-step { background: var(--grey); padding: 25px; border-top: 4px solid var(--primary); border-radius: 8px; }
+
+/* SEZIONE 5S REINTEGRATA */
+.dark-bg { background: #1a1a1a; color: white; }
+.dark-bg p { color: #ccc; }
+.s5-container { display: grid; grid-template-columns: repeat(5, 1fr); gap: 15px; }
+.s5-card { background: #2a2a2a; padding: 20px; border-radius: 8px; text-align: center; border-top: 3px solid var(--primary); transition: transform 0.3s; }
+.s5-card:hover { transform: translateY(-5px); background: var(--primary); }
+.s5-card h4 { margin-bottom: 10px; font-weight: 800; color: white; }
+.s5-card p { font-size: 0.85rem; margin-bottom: 0; }
+.s5-card:hover p { color: white; }
+
+/* Dashboard */
+.dashboard-header { display: flex; justify-content: space-between; align-items: center; margin-bottom: 30px; }
+.search-box { background: white; border: 1px solid var(--border); padding: 10px 15px; border-radius: 5px; width: 300px; display: flex; align-items: center; gap: 10px; }
+.search-box input { border: none; outline: none; width: 100%; }
+.table-wrapper { background: white; border-radius: 8px; box-shadow: 0 4px 12px rgba(0,0,0,0.05); overflow: hidden; }
+table { width: 100%; border-collapse: collapse; }
+th { background: #f1f3f5; padding: 15px; text-align: left; font-size: 0.75rem; text-transform: uppercase; }
+td { padding: 15px; border-bottom: 1px solid #eee; }
+
+/* Tags */
+.status-tag { padding: 5px 10px; border-radius: 4px; font-size: 0.7rem; font-weight: 800; }
+.tag-red { background: #ffe3e3; color: #e03131; }
+.tag-yellow { background: #fff9db; color: #f08c00; }
+.tag-blue { background: #e7f5ff; color: #1971c2; }
+.tag-green { background: #ebfbee; color: #2f9e44; }
+
+/* Footer */
+footer { background: #111; color: white; padding: 40px 0 20px; }
+.footer-container { display: flex; justify-content: space-between; align-items: center; max-width: 1200px; margin: 0 auto; padding: 0 20px; }
+.footer-info p { font-size: 0.85rem; color: #aaa; line-height: 1.8; margin: 0; }
+
+/* QR Code */
+.footer-qr-section { text-align: center; }
+.footer-qr-section p { font-size: 0.6rem; font-weight: 800; color: var(--primary); margin-bottom: 5px; }
+.footer-qr { 
+    width: 50px !important;  
+    height: 50px !important; 
+    background: white; 
+    padding: 3px; 
+    border-radius: 4px; 
+}
+
+.footer-bottom { text-align: center; margin-top: 30px; padding-top: 20px; border-top: 1px solid #333; font-size: 0.7rem; color: #555; }
+
+@media (max-width: 768px) {
+    .process-grid, .s5-container { grid-template-columns: 1fr; }
+    .footer-container { flex-direction: column; gap: 30px; text-align: center; }
+}

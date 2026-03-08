@@ -1,0 +1,134 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Flux Control Logistics | Dashboard Operativa</title>
+    <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="style.css?v=1.2">
+</head>
+<body>
+
+    <nav class="navbar">
+        <div class="nav-container">
+            <div class="logo-wrapper">
+                <img src="Flux Control Logistics logo.png" alt="Flux Control Logo" class="nav-logo">
+            </div>
+            <ul class="nav-links">
+                <li><a href="#hero">Home</a></li>
+                <li><a href="#processo">Processo</a></li>
+                <li><a href="#metodo">5S</a></li>
+                <li><a href="#inventory">Magazzino</a></li>
+            </ul>
+            <div class="nav-status">
+                <span class="pulse"></span> SISTEMA LIVE
+            </div>
+        </div>
+    </nav>
+
+    <section id="hero" class="hero">
+        <div class="hero-overlay"></div>
+        <div class="hero-content">
+            <span class="badge">OPERATIVI DAL 2021</span>
+            <h1>Flux Control Logistics</h1>
+            <p>Piattaforma dedicata alla gestione dei flussi logistici, al controllo delle scorte e all’organizzazione efficiente del magazzino. Trasformiamo i dati in precisione operativa a Treviglio.</p>
+            <div class="hero-btns">
+                <a href="#inventory" class="btn btn-primary">Monitora Scorte</a>
+                <a href="#processo" class="btn btn-outline">Processo Logistico</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="processo" class="section">
+        <div class="container">
+            <div class="section-header">
+                <h2>Processo Logistico Standardizzato</h2>
+                <p>La nostra sequenza operativa per garantire l'integrità del flusso.</p>
+            </div>
+            <div class="process-grid">
+                <div class="process-step"><h3>01. Arrivo Merce</h3><p>Ricezione e spunta colli.</p></div>
+                <div class="process-step"><h3>02. Controllo Qualità</h3><p>Verifica integrità e conformità.</p></div>
+                <div class="process-step"><h3>03. Registrazione</h3><p>Ingresso a sistema gestionale.</p></div>
+                <div class="process-step"><h3>04. Stoccaggio</h3><p>Posizionamento coordinate X-Y-Z.</p></div>
+                <div class="process-step"><h3>05. Preparazione</h3><p>Picking e kitting ordini.</p></div>
+                <div class="process-step"><h3>06. Spedizione</h3><p>Uscita merce e tracking.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <section id="metodo" class="section dark-bg">
+        <div class="container">
+            <div class="section-header">
+                <h2 style="color: white;">Metodologia 5S</h2>
+                <p>Applichiamo standard Lean per eliminare gli sprechi e massimizzare la precisione.</p>
+            </div>
+            <div class="s5-container">
+                <div class="s5-card">
+                    <h4>SEIRI</h4>
+                    <p>Classificazione ABC degli SKU e rimozione obsoleti.</p>
+                </div>
+                <div class="s5-card">
+                    <h4>SEITON</h4>
+                    <p>Mappatura coordinate X-Y-Z per reperimento rapido.</p>
+                </div>
+                <div class="s5-card">
+                    <h4>SEISO</h4>
+                    <p>Manutenzione preventiva e pulizia degli ambienti.</p>
+                </div>
+                <div class="s5-card">
+                    <h4>SEIKETSU</h4>
+                    <p>Standardizzazione con procedure operative (SOP).</p>
+                </div>
+                <div class="s5-card">
+                    <h4>SHITSUKE</h4>
+                    <p>Sostenere il sistema tramite audit e monitoraggio KPI.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="inventory" class="section light-bg">
+        <div class="container">
+            <div class="dashboard-header">
+                <h2>Warehouse Management System</h2>
+                <div class="search-box">
+                    <i class="fas fa-search"></i>
+                    <input type="text" id="inventorySearch" placeholder="Cerca SKU o componente...">
+                </div>
+            </div>
+            <div class="table-wrapper">
+                <table id="inventoryTable">
+                    <thead>
+                        <tr>
+                            <th>Codice SKU</th>
+                            <th>Descrizione Componente</th>
+                            <th>Ubicazione</th>
+                            <th>Quantità</th>
+                            <th>Stato Scorta</th>
+                        </tr>
+                    </thead>
+                    <tbody id="inventoryBody"></tbody>
+                </table>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="footer-container">
+            <div class="footer-info">
+                <p><strong>Flux Control Logistics S.r.l.</strong><br>Sede Operativa: Treviglio (BG)<br>Email: operations@fluxcontrol.it</p>
+            </div>
+            <div class="footer-qr-section">
+                <p>ACCESSO RAPIDO</p>
+                <img src="Qrcode.png" alt="QR Code" class="footer-qr">
+            </div>
+        </div>
+        <div class="footer-bottom">
+            &copy; 2026 Flux Control Logistics - Structured Flows. Real Control.
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
